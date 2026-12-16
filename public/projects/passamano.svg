@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+	<!-- Passamano: il telefono che passa di mano -->
+	<rect width="64" height="64" rx="14" fill="#f2b544" />
+	<g transform="translate(8 8) rotate(-6 24 24) scale(2)" fill="none" stroke="#2a1d05" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+		<path d="M8.5 3.5h7a1.5 1.5 0 0 1 1.5 1.5v14a1.5 1.5 0 0 1-1.5 1.5h-7A1.5 1.5 0 0 1 7 19V5a1.5 1.5 0 0 1 1.5-1.5Z M11 17.5h2 M3 9.5a6 6 0 0 1 2.2-4.6 M3.6 5.2l1.6-.3.3 1.6 M21 14.5a6 6 0 0 1-2.2 4.6 M20.4 18.8l-1.6.3-.3-1.6" />
+	</g>
+</svg>

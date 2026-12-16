@@ -129,6 +129,18 @@ export const projects = [
     cta: "Guarda le statistiche",
   },
   {
+    name: "Passamano",
+    slug: "passamano",
+    icon: "/projects/passamano.svg",
+    tagline: "Giochi di gruppo con un solo telefono",
+    description:
+      "Una raccolta di giochi da fare in compagnia, per le serate o in autobus, con un solo telefono che passa di mano: Impostore, Storie Nere con decine di enigmi originali, Lupi con la guida per il narratore, Chi sono? e Categorie, dove ognuno scrive le risposte sul proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
+    stack: ["Astro", "Preact", "TypeScript", "PWA"],
+    url: projectUrl("passamano"),
+    repo: "https://github.com/federicodiluca/passamano",
+    cta: "Gioca",
+  },
+  {
     name: "Duetrack",
     slug: "duetrack",
     homeHidden: true,
@@ -152,6 +164,30 @@ export const projects = [
     url: projectUrl("listo"),
     repo: "https://github.com/federicodiluca/listo",
     cta: "Prova l'app",
+  },
+  {
+    name: "Luci di Natale",
+    slug: "led-matrix-animation",
+    icon: "/projects/led-matrix-animation.svg",
+    tagline: "Animazioni per una rete LED 16×64 sulla facciata di casa",
+    description:
+      "Un catalogo di animazioni natalizie disegnate pixel per pixel per una rete di LED da 16×64 punti, appesa in verticale e comandata da un'app via Bluetooth: Babbo Natale, alberi, Capodanno, Befana e decorazioni d'inverno. Ogni animazione è generata da uno script Python e rispetta i limiti dell'app, come il numero massimo di fotogrammi. Il sito mostra le anteprime con i LED a puntini.",
+    stack: ["Python", "Pillow", "GIF", "GitHub Pages"],
+    url: projectUrl("led-matrix-animation"),
+    repo: "https://github.com/federicodiluca/led-matrix-animation",
+    cta: "Guarda le animazioni",
+  },
+  {
+    name: "Open Day",
+    slug: "open-day",
+    icon: "/projects/open-day.svg",
+    tagline: "Sfide di informatica per gli open day della scuola",
+    description:
+      "Mini-giochi per far provare l'informatica a chi visita la scuola: circuiti, porte logiche, numeri binari, un robot da programmare e un po' di CSS, con livelli e stelle da conquistare. Pagine statiche senza dipendenze, che funzionano anche offline sui PC del laboratorio e sullo smartphone.",
+    stack: ["HTML", "CSS", "JavaScript"],
+    url: projectUrl("open-day"),
+    repo: "https://github.com/federicodiluca/open-day",
+    cta: "Prova le sfide",
   },
 ] as const;
 
