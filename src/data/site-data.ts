@@ -81,6 +81,18 @@ export const projects = [
     cta: "Prova l'app",
   },
   {
+    name: "Passamano",
+    slug: "passamano",
+    icon: "/projects/passamano.svg",
+    tagline: "Giochi di gruppo con un solo telefono",
+    description:
+      "Otto giochi da fare in compagnia, per le serate o in autobus, con un solo telefono che passa di mano: Impostore, Lupi con la guida per il narratore, Chi sono?, Storie Nere con decine di enigmi originali, Parole vietate e Tre round a squadre, Sulla stessa onda e Categorie, dove ognuno scrive le risposte sul proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
+    stack: ["Astro", "Preact", "TypeScript", "PWA"],
+    url: projectUrl("passamano"),
+    repo: "https://github.com/federicodiluca/passamano",
+    cta: "Gioca",
+  },
+  {
     name: "School Feed Monitor",
     slug: "school-feed-monitor",
     icon: "/projects/school-feed-monitor.svg",
@@ -127,18 +139,6 @@ export const projects = [
     url: projectUrl("lascimmiavince"),
     repo: "https://github.com/federicodiluca/la-scimmia-vince",
     cta: "Guarda le statistiche",
-  },
-  {
-    name: "Passamano",
-    slug: "passamano",
-    icon: "/projects/passamano.svg",
-    tagline: "Giochi di gruppo con un solo telefono",
-    description:
-      "Otto giochi da fare in compagnia, per le serate o in autobus, con un solo telefono che passa di mano: Impostore, Lupi con la guida per il narratore, Chi sono?, Storie Nere con decine di enigmi originali, Parole vietate e Tre round a squadre, Sulla stessa onda e Categorie, dove ognuno scrive le risposte sul proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
-    stack: ["Astro", "Preact", "TypeScript", "PWA"],
-    url: projectUrl("passamano"),
-    repo: "https://github.com/federicodiluca/passamano",
-    cta: "Gioca",
   },
   {
     name: "Duetrack",
