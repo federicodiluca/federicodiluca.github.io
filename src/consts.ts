@@ -1,7 +1,7 @@
 // Dominio del sito personale. Se cambia, aggiornare anche public/CNAME di conseguenza.
 export const SITE_URL = "https://federicodiluca.com";
 
-/** I progetti personali vivono ciascuno su un sottodominio, es. https://vocabe.federicodiluca.com/.
+/** I progetti personali vivono ciascuno su un sottodominio, es. https://profclick.federicodiluca.com/.
  *  Il sottodominio non coincide per forza col nome del repo: è senza trattini
  *  (repo school-feed-monitor → schoolfeedmonitor.federicodiluca.com). */
 export const projectUrl = (subdomain: string) => `https://${subdomain}.${new URL(SITE_URL).host}/`;

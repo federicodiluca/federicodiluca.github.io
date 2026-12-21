@@ -7,7 +7,7 @@ import { projects } from "../../data/site-data";
 import { SITE_URL } from "../../consts";
 
 const description =
-  "I progetti di Federico Di Luca, gratuiti e open source: ProfClick, il piano di lavoro del docente, Vocabe, una parola italiana al giorno, Duetrack, i pagamenti delle lezioni da Google Calendar, Listo e altri.";
+  "I progetti di Federico Di Luca, gratuiti e open source: ProfClick, il piano di lavoro del docente, Passamano, i giochi di gruppo con un solo telefono, School Feed Monitor, gli avvisi della scuola su Telegram, e altri.";
 
 // Una voce per progetto: aiuta Google a capire che sono software reali e non pagine di testo.
 const jsonLd = projects.map((p) => ({
@@ -27,7 +27,7 @@ const jsonLd = projects.map((p) => ({
   <PageHeader
     eyebrow="Gratuiti e con codice aperto"
     title="Progetti"
-    lead="Strumenti nati da un bisogno concreto — il mio o di chi lavora intorno a me — e portati fino al punto in cui potessero servire anche ad altri. Sono tutti gratuiti e con il codice pubblico: si possono usare, leggere e, volendo, migliorare."
+    lead="Strumenti nati da un bisogno concreto, il mio o di chi lavora intorno a me, e portati fino al punto in cui potessero servire anche ad altri. Sono tutti gratuiti e con il codice pubblico: si possono usare, leggere e, volendo, migliorare."
     icons={["spark", "code", "terminal"]}
   />
 
@@ -49,7 +49,7 @@ const jsonLd = projects.map((p) => ({
 <style>
   .projects-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(22rem, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
     gap: 1.5rem;
   }
 

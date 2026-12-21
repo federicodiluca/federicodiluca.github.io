@@ -4,8 +4,10 @@ import { hardSkills } from "../data/site-data";
 
 <ul class="skills-grid">
   {hardSkills.map((skill) => (
-    <li class="skill-item" title={skill.alt}>
-      <img src={skill.url} alt={skill.alt} width="36" height="36" loading="lazy" />
+    <li class="skill-item">
+      {/* Il nome è scritto sotto: l'icona è decorativa e non va letta due volte. */}
+      <img src={skill.url} alt="" width="36" height="36" loading="lazy" />
+      <span class="skill-name">{skill.alt}</span>
     </li>
   ))}
 </ul>
@@ -13,7 +15,7 @@ import { hardSkills } from "../data/site-data";
 <style>
   .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(4rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr));
     gap: 1rem;
     list-style: none;
     margin: 0;
@@ -22,13 +24,22 @@ import { hardSkills } from "../data/site-data";
 
   .skill-item {
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
-    aspect-ratio: 1;
+    gap: 0.6rem;
     background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: 0.6rem;
-    padding: 0.75rem;
+    padding: 1rem 0.5rem 0.8rem;
+  }
+
+  .skill-name {
+    color: var(--color-text-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-align: center;
   }
 
   .skill-item img {

@@ -86,7 +86,7 @@ export const projects = [
     icon: "/projects/passamano.svg",
     tagline: "Giochi di gruppo con un solo telefono",
     description:
-      "Otto giochi da fare in compagnia, per le serate o in autobus, con un solo telefono che passa di mano: Impostore, Lupi con la guida per il narratore, Chi sono?, Storie Nere con decine di enigmi originali, Parole vietate e Tre round a squadre, Sulla stessa onda e Categorie, dove ognuno scrive le risposte sul proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
+      "Venti giochi da fare in compagnia, per le serate o in autobus, quasi tutti con un solo telefono che passa di mano: Impostore, Lupi con la guida per il narratore, Chi sono?, gli enigmi di Cos'è successo?, La spia, i giochi a squadre e le carte da ridere. In alcuni, come Nomi, cose, città, ognuno usa il proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
     stack: ["Astro", "Preact", "TypeScript", "PWA"],
     url: projectUrl("passamano"),
     repo: "https://github.com/federicodiluca/passamano",
@@ -125,7 +125,7 @@ export const projects = [
       "App per ampliare il lessico italiano: ogni giorno una parola con significato, esempi, etimologia e curiosità, e un ripasso guidato da un algoritmo di ripetizione spaziata. Funziona offline, non chiede account e non salva nulla su un server: i progressi restano sul dispositivo.",
     stack: ["React", "TypeScript", "Vite", "PWA", "Vitest"],
     url: projectUrl("vocabe"),
-    repo: "https://github.com/federicodiluca/Vocabe",
+    repo: "https://github.com/federicodiluca/vocabe",
     cta: "Prova l'app",
   },
   {
