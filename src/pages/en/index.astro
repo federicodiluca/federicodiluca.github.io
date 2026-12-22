@@ -46,7 +46,7 @@ const path = [
     start: e.start,
     title: `${t(e.title)} in ${t(e.subTitle)}`,
     subtitle: t(e.institute),
-    meta: `Grade: ${e.mark}`,
+    meta: "mark" in e ? `Grade: ${e.mark}` : undefined,
     date: t(e.date),
     steps: e.steps.map((s) => ({ title: s.title, subtitle: t(s.institute), meta: t(s.note), date: t(s.date) })),
   })),

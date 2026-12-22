@@ -55,7 +55,6 @@ export const education = [
   {
     title: "Laurea Triennale",
     institute: "Università di Bologna",
-    mark: "109 / 110",
     subTitle: "Ingegneria Biomedica",
     date: "Settembre 2014 – Luglio 2017",
     start: "2014-09",
@@ -248,7 +247,7 @@ export const careerPath = [
     start: e.start,
     title: `${e.title} in ${e.subTitle}`,
     subtitle: e.institute,
-    meta: `Voto: ${e.mark}`,
+    meta: "mark" in e ? `Voto: ${e.mark}` : undefined,
     date: e.date,
     steps: e.steps.map((s) => ({ title: s.title, subtitle: s.institute, meta: s.note, date: s.date })),
   })),
