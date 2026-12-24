@@ -1,6 +1,7 @@
 ---
 title: "Duetrack: come è nato"
-description: "Perché ho costruito Duetrack, che calcola chi ti deve cosa leggendo il tuo Google Calendar, e le scelte dietro: calendario in sola lettura, nessun server, pagamenti a blocchi."
+description: "Perché ho costruito Duetrack, che calcola chi ti deve cosa da Google Calendar, e le scelte dietro: sola lettura, nessun server, pagamenti a blocchi."
+published: 2026-10-04
 draft: false
 ---
 

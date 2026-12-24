@@ -1,6 +1,7 @@
 ---
 title: "School Feed Monitor: come è nato"
-description: "Perché ho costruito School Feed Monitor, che legge più di cento siti di Ministero, USR e uffici provinciali e avvisa su Telegram, e perché ho messo da parte la versione con account ed email."
+description: "Perché ho costruito School Feed Monitor, che legge oltre cento siti di Ministero, USR e uffici provinciali e avvisa su Telegram."
+published: 2026-10-04
 draft: false
 ---
 

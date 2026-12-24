@@ -10,7 +10,7 @@ import { SITE_URL, BOOK_RELEASED } from "../../consts";
 // Durante il teaser la pagina esiste (così un link condiviso funziona già) ma resta fuori
 // dall'indice: Google memorizzerebbe una pagina quasi vuota.
 const description = BOOK_RELEASED
-  ? `«${book.title}», il primo libro di Federico Di Luca: 45 storie vere della storia dell'informatica, da Ada Lovelace a Unix, ognuna con un cruciverba crittografato. Prova uno schema online.`
+  ? `«${book.title}», il primo libro di Federico Di Luca: 45 storie vere dell'informatica, ognuna con un cruciverba crittografato. Provane uno.`
   : "Sta arrivando qualcosa: un progetto diverso dal solito, per chi ama l'informatica e i rompicapi.";
 
 const details = [book.format, `${book.pages} pagine`, book.isbn && `ISBN ${book.isbn}`].filter(Boolean);

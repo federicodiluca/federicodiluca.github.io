@@ -12,7 +12,7 @@ const jsonLd = publications.map((pub) => ({
   "@context": "https://schema.org",
   "@type": "ScholarlyArticle",
   headline: pub.title,
-  datePublished: pub.date,
+  datePublished: pub.isoDate,
   isPartOf: { "@type": "Periodical", name: pub.journal },
   url: pub.url,
   author: { "@id": `${SITE_URL}/#person` },

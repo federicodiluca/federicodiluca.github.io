@@ -1,6 +1,7 @@
 ---
 title: "La Scimmia Vince: come è nato"
-description: "Perché ho costruito La Scimmia Vince, le statistiche oneste sul SuperEnalotto dal 1997 a oggi, e quali test statistici usa per smontare numeri caldi, freddi e ritardatari."
+description: "Perché ho costruito La Scimmia Vince, statistiche oneste sul SuperEnalotto dal 1997, e i test che smontano numeri caldi, freddi e ritardatari."
+published: 2026-10-04
 draft: false
 ---
 

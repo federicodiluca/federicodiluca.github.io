@@ -1,6 +1,8 @@
 ---
 title: "Vocabe: come è nata l'app di una parola italiana al giorno"
-description: "Perché ho costruito Vocabe, una parola italiana al giorno con ripasso a ripetizione spaziata, e perché l'ho lasciata una web app senza account, senza pubblicità e senza store."
+seoTitle: "Vocabe: come è nata l'app delle parole"
+description: "Perché ho costruito Vocabe, una parola italiana al giorno con ripetizione spaziata, e perché è una web app senza account, pubblicità o store."
+published: 2026-10-04
 draft: false
 ---
 

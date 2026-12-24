@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
 import { SITE_URL, LOCALES, DEFAULT_LOCALE, SHOW_PRIVATE_LESSONS, BOOK_RELEASED, translationPair } from "./src/consts.ts";
@@ -26,6 +27,15 @@ const blogRedirects = {
   "machine-learning-classificazione": PUBBLICAZIONI,
   "ricerca-sviluppo-azienda": PUBBLICAZIONI,
 };
+
+// lastmod in sitemap solo dove la data è vera: le schede progetto, dal loro frontmatter
+// (updated, altrimenti published). Una data uguale per tutte le pagine Google la ignorerebbe.
+function storyLastmod(pathname) {
+  const slug = pathname.match(/^\/progetti\/([^/]+)\/$/)?.[1];
+  if (!slug) return undefined;
+  const story = readFileSync(new URL(`./src/content/progetti/${slug}.md`, import.meta.url), "utf8");
+  return (story.match(/^updated: (\S+)/m) ?? story.match(/^published: (\S+)/m))?.[1];
+}
 
 export default defineConfig({
   site: SITE_URL,
@@ -65,6 +75,8 @@ export default defineConfig({
             { lang: "x-default", url: it },
           ];
         }
+        const lastmod = storyLastmod(new URL(item.url).pathname);
+        if (lastmod) item.lastmod = lastmod;
         return item;
       },
     }),

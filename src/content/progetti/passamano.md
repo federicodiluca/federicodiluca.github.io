@@ -1,6 +1,9 @@
 ---
 title: "Passamano: giochi di gruppo con un solo telefono"
-description: "Perché ho costruito Passamano, una raccolta di giochi da serata che funziona con un telefono solo e anche offline, e come fa Nomi, cose, città a collegare più telefoni senza un server."
+seoTitle: "Passamano: come sono nati i giochi"
+description: "Perché ho costruito Passamano, giochi da serata con un telefono solo e anche offline, e come fa a collegare più telefoni senza un server."
+published: 2026-12-19
+updated: 2026-12-21
 draft: false
 ---
 

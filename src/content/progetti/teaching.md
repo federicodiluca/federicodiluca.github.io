@@ -1,6 +1,8 @@
 ---
 title: "teaching: come sono nate le attività per la classe"
-description: "Perché ho raccolto in un unico sito le attività interattive che uso nelle lezioni di informatica, e perché sono pagine HTML senza framework, senza account e senza dati degli studenti."
+seoTitle: "teaching: come sono nate le attività"
+description: "Perché ho raccolto in un sito le attività interattive delle mie lezioni di informatica, in HTML senza framework, account o dati degli studenti."
+published: 2026-11-19
 draft: false
 ---
 

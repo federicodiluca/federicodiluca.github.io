@@ -1,6 +1,8 @@
 ---
 title: "ProfClick: come è nato il piano di lavoro del docente"
-description: "Perché ho costruito ProfClick, l'app che ricava il piano delle lezioni dall'orario e dal programma, e le scelte che ci sono dietro: niente server, voti della classe e non degli studenti, un piano che si sistema da solo."
+seoTitle: "ProfClick: come è nata l'app per docenti"
+description: "Perché ho costruito ProfClick, che ricava il piano delle lezioni da orario e programma: niente server, nessun dato degli studenti."
+published: 2026-10-04
 draft: false
 ---
 

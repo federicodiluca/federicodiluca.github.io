@@ -7,7 +7,7 @@ import { projects } from "../../data/site-data";
 import { SITE_URL } from "../../consts";
 
 const description =
-  "I progetti di Federico Di Luca, gratuiti e quasi tutti open source: ProfClick, il piano di lavoro del docente, Passamano, i giochi di gruppo con un solo telefono, School Feed Monitor, gli avvisi della scuola su Telegram, e altri.";
+  "I progetti di Federico Di Luca, gratuiti e quasi tutti open source: ProfClick per i docenti, Passamano per le serate, School Feed Monitor e altri.";
 
 // Una voce per progetto: aiuta Google a capire che sono software reali e non pagine di testo.
 const jsonLd = projects.map((p) => ({
@@ -33,6 +33,7 @@ const jsonLd = projects.map((p) => ({
 
   <section class="section">
     <div class="container">
+      <h2 class="visually-hidden">Tutti i progetti</h2>
       <div class="projects-list">
         {projects.map((project) => <ProjectCard {...project} />)}
       </div>

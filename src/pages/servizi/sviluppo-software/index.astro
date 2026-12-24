@@ -1,6 +1,6 @@
 ---
 import BaseLayout from "../../../layouts/BaseLayout.astro";
-import { AUTHOR } from "../../../consts";
+import { AUTHOR, SITE_URL } from "../../../consts";
 import Icon from "../../../components/Icon.astro";
 import PageHeader from "../../../components/PageHeader.astro";
 import CtaBand from "../../../components/CtaBand.astro";
@@ -15,7 +15,7 @@ const jsonLd = {
   serviceType: "Sviluppo software",
   name: "Sviluppo software freelance",
   description,
-  provider: { "@type": "Person", name: AUTHOR.name },
+  provider: { "@id": `${SITE_URL}/#person` },
   areaServed: AUTHOR.serviceArea,
 };
 
@@ -51,7 +51,7 @@ const idealePer = [
 ];
 ---
 
-<BaseLayout title="Sviluppo software freelance" description={description} jsonLd={jsonLd}>
+<BaseLayout title="Sviluppatore software freelance a Pesaro" description={description} jsonLd={jsonLd}>
   <PageHeader
     eyebrow="Pesaro · Fano · Urbino · Rimini · da remoto"
     title="Sviluppo software freelance"

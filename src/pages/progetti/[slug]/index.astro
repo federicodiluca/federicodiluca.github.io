@@ -21,6 +21,8 @@ const { story, project } = Astro.props;
 const { Content } = await render(story);
 const pageURL = new URL(`/progetti/${project.slug}/`, SITE_URL).toString();
 
+const isoDate = (date: Date) => date.toISOString().slice(0, 10);
+
 // Stessa entità Person della home: il racconto e l'app risultano entrambi di Federico.
 const jsonLd = [
   {
@@ -30,6 +32,10 @@ const jsonLd = [
     description: story.data.description,
     url: pageURL,
     inLanguage: "it-IT",
+    ...(story.data.published && {
+      datePublished: isoDate(story.data.published),
+      dateModified: isoDate(story.data.updated ?? story.data.published),
+    }),
     author: { "@id": `${SITE_URL}/#person` },
     about: {
       "@type": "SoftwareApplication",
@@ -51,7 +57,7 @@ const jsonLd = [
 ];
 ---
 
-<BaseLayout title={story.data.title} description={story.data.description} type="article" jsonLd={jsonLd}>
+<BaseLayout title={story.data.seoTitle ?? story.data.title} description={story.data.description} type="article" jsonLd={jsonLd}>
   <PageHeader eyebrow={project.tagline} title={story.data.title} lead={project.description}>
     <a class="btn btn-primary" href={project.url}>{project.cta}</a>
     {"repo" in project && <a class="btn btn-outline" href={project.repo} rel="noopener noreferrer">Codice su GitHub</a>}

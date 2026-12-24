@@ -1,6 +1,8 @@
 ---
 title: "Listo: come è nato, dal congelatore in poi"
-description: "Perché ho costruito Listo, le liste in cui ogni cosa può stare in più categorie, partendo dall'inventario del congelatore, e come funziona offline con la sincronizzazione su Google Sheets."
+seoTitle: "Listo: come è nato"
+description: "Perché ho costruito Listo, liste in cui ogni cosa sta in più categorie, partendo dal congelatore, e come funziona offline e con Google Sheets."
+published: 2026-10-04
 draft: false
 ---
 

@@ -196,6 +196,7 @@ export const publications = [
     title:
       "Human Being Detection from UWB NLOS Signals: Accuracy and Generality of Advanced Machine Learning Models",
     date: "Febbraio 2022",
+    isoDate: "2022-02",
     journal: "MDPI - Sensors",
     url: "https://www.mdpi.com/1507940",
     abstract:

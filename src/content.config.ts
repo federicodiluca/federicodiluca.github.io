@@ -7,10 +7,17 @@ import { glob } from "astro/loaders";
 const progetti = defineCollection({
   loader: glob({ pattern: "*.md", base: "./src/content/progetti" }),
   schema: z.object({
-    /** Il <title> e il titolo della pagina, senza il nome del sito (lo aggiunge il layout). */
+    /** Il titolo della pagina (H1) e, se manca seoTitle, anche il <title>, senza il nome del sito
+     *  (lo aggiunge il layout). */
     title: z.string(),
+    /** Versione corta per il <title>, quando col nome del sito supererebbe i 60 caratteri. */
+    seoTitle: z.string().optional(),
     /** Meta description: una frase che dica di cosa parla il racconto, non dell'app. */
     description: z.string(),
+    /** Data in cui il racconto è andato online: finisce nei dati strutturati e nella sitemap. */
+    published: z.date().optional(),
+    /** Ultima modifica sostanziale del testo, se c'è stata: va cambiata a mano. */
+    updated: z.date().optional(),
     draft: z.boolean().default(true),
   }),
 });
