@@ -55,7 +55,6 @@ export const education = [
   {
     title: "Laurea Triennale",
     institute: "Università di Bologna",
-    mark: "109 / 110",
     subTitle: "Ingegneria Biomedica",
     date: "Settembre 2014 – Luglio 2017",
     start: "2014-09",
@@ -86,7 +85,7 @@ export const projects = [
     icon: "/projects/passamano.svg",
     tagline: "Giochi di gruppo con un solo telefono",
     description:
-      "Otto giochi da fare in compagnia, per le serate o in autobus, con un solo telefono che passa di mano: Impostore, Lupi con la guida per il narratore, Chi sono?, Storie Nere con decine di enigmi originali, Parole vietate e Tre round a squadre, Sulla stessa onda e Categorie, dove ognuno scrive le risposte sul proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
+      "Decine di giochi da fare in compagnia, per le serate o in autobus, quasi tutti con un solo telefono che passa di mano: Impostore, Lupi con la guida per il narratore, Chi sono?, gli enigmi di Cos'è successo?, La spia, i giochi a squadre e le carte da ridere. In alcuni, come Nomi, cose, città, ognuno usa il proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
     stack: ["Astro", "Preact", "TypeScript", "PWA"],
     url: projectUrl("passamano"),
     repo: "https://github.com/federicodiluca/passamano",
@@ -125,7 +124,7 @@ export const projects = [
       "App per ampliare il lessico italiano: ogni giorno una parola con significato, esempi, etimologia e curiosità, e un ripasso guidato da un algoritmo di ripetizione spaziata. Funziona offline, non chiede account e non salva nulla su un server: i progressi restano sul dispositivo.",
     stack: ["React", "TypeScript", "Vite", "PWA", "Vitest"],
     url: projectUrl("vocabe"),
-    repo: "https://github.com/federicodiluca/Vocabe",
+    repo: "https://github.com/federicodiluca/vocabe",
     cta: "Prova l'app",
   },
   {
@@ -248,7 +247,7 @@ export const careerPath = [
     start: e.start,
     title: `${e.title} in ${e.subTitle}`,
     subtitle: e.institute,
-    meta: `Voto: ${e.mark}`,
+    meta: "mark" in e ? `Voto: ${e.mark}` : undefined,
     date: e.date,
     steps: e.steps.map((s) => ({ title: s.title, subtitle: s.institute, meta: s.note, date: s.date })),
   })),

@@ -1,6 +1,6 @@
 ---
 title: "Passamano: giochi di gruppo con un solo telefono"
-description: "Perché ho costruito Passamano, una raccolta di giochi da serata che funziona con un telefono solo e anche offline, e come fa Categorie a collegare più telefoni senza un server."
+description: "Perché ho costruito Passamano, una raccolta di giochi da serata che funziona con un telefono solo e anche offline, e come fa Nomi, cose, città a collegare più telefoni senza un server."
 draft: false
 ---
 
@@ -23,11 +23,11 @@ tenendo conto di guardia e strega e si accorge da sola di chi ha vinto. La parti
 anche se si ricarica la pagina.
 
 **Contenuti originali.** Le meccaniche dei giochi di società sono di tutti, i nomi e i testi dei
-giochi commerciali no. Per questo i giochi hanno nomi generici e le storie di Storie Nere sono
-scritte da zero, divise per tema e difficoltà. Quando una storia cita un fatto storico, c'è una
+giochi commerciali no. Per questo i giochi hanno nomi generici e gli enigmi di Cos'è successo? sono
+scritti da zero, divisi per tema e difficoltà. Quando un enigma cita un fatto storico, c'è una
 nota che dice se è vero o una leggenda.
 
-**Più telefoni senza un server.** In Categorie un telefono fa da arbitro e gli altri scrivono le
+**Più telefoni senza un server.** In Nomi, cose, città un telefono fa da arbitro e gli altri scrivono le
 risposte sul proprio. Per avere le stesse categorie e le stesse lettere basta un codice di
 cinque caratteri: tutto il resto si ricava dal codice in modo deterministico, quindi non serve
 nessun server e funziona anche senza rete.

@@ -82,6 +82,7 @@ const schemas = [personSchema, ...(jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [j
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:image" content={imageURL} />
+    <meta property="og:image:alt" content={fullTitle} />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:locale" content={locale === "it" ? "it_IT" : "en_US"} />
 
