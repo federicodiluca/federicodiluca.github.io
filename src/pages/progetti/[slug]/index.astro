@@ -35,7 +35,7 @@ const jsonLd = [
       "@type": "SoftwareApplication",
       name: project.name,
       url: project.url,
-      codeRepository: project.repo,
+      codeRepository: "repo" in project ? project.repo : undefined,
       author: { "@id": `${SITE_URL}/#person` },
     },
   },
@@ -54,7 +54,7 @@ const jsonLd = [
 <BaseLayout title={story.data.title} description={story.data.description} type="article" jsonLd={jsonLd}>
   <PageHeader eyebrow={project.tagline} title={story.data.title} lead={project.description}>
     <a class="btn btn-primary" href={project.url}>{project.cta}</a>
-    <a class="btn btn-outline" href={project.repo} rel="noopener noreferrer">Codice su GitHub</a>
+    {"repo" in project && <a class="btn btn-outline" href={project.repo} rel="noopener noreferrer">Codice su GitHub</a>}
   </PageHeader>
 
   <section class="section">

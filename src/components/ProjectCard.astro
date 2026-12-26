@@ -11,7 +11,8 @@ interface Props {
   description: string;
   stack: readonly string[];
   url: string;
-  repo: string;
+  /** Assente per i progetti con il repo privato. */
+  repo?: string;
   cta: string;
   /** Su /progetti/ la descrizione è per esteso; in home resta compatta. */
   compact?: boolean;
@@ -46,7 +47,7 @@ const storyHref = story && !story.data.draft ? `/progetti/${slug}/` : undefined;
     <a class="btn btn-primary" href={url} target="_blank" rel="noopener noreferrer">{cta}</a>
     <div class="project-links">
       {storyHref && <a class="project-story" href={storyHref}>Come è nato →</a>}
-      <a class="project-repo" href={repo} target="_blank" rel="noopener noreferrer">{compact ? "GitHub" : "Codice su GitHub"}</a>
+      {repo && <a class="project-repo" href={repo} target="_blank" rel="noopener noreferrer">{compact ? "GitHub" : "Codice su GitHub"}</a>}
     </div>
   </div>
 </article>

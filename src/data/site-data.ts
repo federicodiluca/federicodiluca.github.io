@@ -88,7 +88,6 @@ export const projects = [
       "Decine di giochi da fare in compagnia, per le serate o in autobus, quasi tutti con un solo telefono che passa di mano: Impostore, Lupi con la guida per il narratore, Chi sono?, gli enigmi di Cos'è successo?, La spia, i giochi a squadre e le carte da ridere. In alcuni, come Nomi, cose, città, ognuno usa il proprio telefono collegandosi con un codice. Funziona offline, si installa sulla schermata Home e non usa account né server.",
     stack: ["Astro", "Preact", "TypeScript", "PWA"],
     url: projectUrl("passamano"),
-    repo: "https://github.com/federicodiluca/passamano",
     cta: "Gioca",
   },
   {

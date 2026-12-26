@@ -7,7 +7,7 @@ import { projects } from "../../data/site-data";
 import { SITE_URL } from "../../consts";
 
 const description =
-  "I progetti di Federico Di Luca, gratuiti e open source: ProfClick, il piano di lavoro del docente, Passamano, i giochi di gruppo con un solo telefono, School Feed Monitor, gli avvisi della scuola su Telegram, e altri.";
+  "I progetti di Federico Di Luca, gratuiti e quasi tutti open source: ProfClick, il piano di lavoro del docente, Passamano, i giochi di gruppo con un solo telefono, School Feed Monitor, gli avvisi della scuola su Telegram, e altri.";
 
 // Una voce per progetto: aiuta Google a capire che sono software reali e non pagine di testo.
 const jsonLd = projects.map((p) => ({
@@ -16,7 +16,7 @@ const jsonLd = projects.map((p) => ({
   name: p.name,
   description: p.description,
   url: p.url,
-  codeRepository: p.repo,
+  codeRepository: "repo" in p ? p.repo : undefined,
   applicationCategory: "UtilitiesApplication",
   author: { "@id": `${SITE_URL}/#person` },
   offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
